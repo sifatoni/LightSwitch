@@ -33,3 +33,6 @@ One switch for every RGB light in the PC: graphics card, RAM, motherboard and an
 Needs Python 3.12+ on Windows. Run `build.bat`; the exe appears in `dist\`.
 
 Settings and the log are in `%APPDATA%\LightSwitch\`.
+
+## License
+MIT. LightSwitch talks to OpenRGB (GPL-2.0) through its SDK server; OpenRGB itself is not included.
